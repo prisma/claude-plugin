@@ -1,0 +1,28 @@
+# Prisma plugin for Claude Code
+
+Connects Claude Code to Prisma's hosted MCP server and adds a skill for setting up a Postgres database.
+
+## What it includes
+
+- **Hosted MCP server** (`https://mcp.prisma.io/mcp`): create, list and query Prisma Postgres databases, manage connection strings and backups, inspect Prisma Compute apps and deployments, and work with Object Storage buckets. See the [list of tools](https://www.prisma.io/docs/ai/mcp-tools).
+- **`prisma-postgres-setup` skill**: reuses a database that is already configured, creates one in your Prisma account, or offers a temporary one with `npx create-db` when you have no account. It is a copy of the skill in [prisma/skills](https://github.com/prisma/skills/tree/main/prisma-postgres-setup).
+
+## Setup
+
+Install the plugin, then run `/mcp` in Claude Code and sign in with your Prisma account. Select the workspace the server may use. If you don't have an account, sign up at [Prisma Console](https://console.prisma.io).
+
+The server manages existing resources. It does not build or upload your code. To deploy an app, follow the [Prisma Compute guide](https://www.prisma.io/docs/prisma-compute/deploy).
+
+## Try it
+
+- "List my Prisma Postgres databases and show which project each belongs to."
+- "I need a Postgres database for this app and have no account."
+- "Show the latest deployment logs for my Prisma Compute app."
+
+Some tools change or delete resources. Check the workspace and the resource before you approve an operation.
+
+## Links
+
+- [MCP server documentation](https://www.prisma.io/docs/ai/tools/mcp-server)
+- [Privacy](https://www.prisma.io/privacy)
+- [Terms](https://www.prisma.io/terms)

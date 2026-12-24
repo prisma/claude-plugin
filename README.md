@@ -9,13 +9,21 @@ Connects Claude Code to Prisma's hosted MCP server and adds a skill for setting 
 
 ## Setup
 
-Install the plugin, then run `/mcp` in Claude Code and sign in with your Prisma account. Select the workspace the server may use. If you don't have an account, sign up at [Prisma Console](https://console.prisma.io).
+Install the plugin in Claude Code:
 
-The server manages existing resources. It does not build or upload your code. To deploy an app, follow the [Prisma Compute guide](https://www.prisma.io/docs/prisma-compute/deploy).
+```text
+/plugin install prisma@claude-plugins-official
+```
+
+Then run `/mcp` and sign in with your Prisma account. Select the workspace the server may use. If you don't have an account, sign up at [Prisma Console](https://console.prisma.io).
+
+The Compute tools manage existing apps and deployments. They do not build or upload your code. To deploy an app, follow the [Prisma Compute guide](https://www.prisma.io/docs/prisma-compute/deploy).
+
+The plugin has no local server. To run Prisma ORM migrations or open Prisma Studio, use the Prisma CLI in your project.
 
 ## Try it
 
-- "List my Prisma Postgres databases and show which project each belongs to."
+- "List my Prisma projects and Prisma Postgres databases."
 - "I need a Postgres database for this app and have no account."
 - "Show the latest deployment logs for my Prisma Compute app."
 

@@ -1,7 +1,11 @@
 {
   "name": "prisma",
-  "description": "Prisma MCP integration for Postgres database management, schema migrations, SQL queries, and connection string management. Provision Prisma Postgres databases, run migrations, and interact with your data directly. Need a Postgres database now? Run npx create-db (no signup, claim it later).",
+  "description": "Prisma Postgres (managed PostgreSQL) and Prisma Compute (TypeScript app hosting) through Prisma's hosted MCP server. Needs a Prisma account; the server does not upload code. Need a Postgres database now? Run npx create-db (no signup, claim it later).",
   "author": {
     "name": "Prisma"
-  }
+  },
+  "homepage": "https://www.prisma.io/docs/ai/tools/mcp-server",
+  "repository": "https://github.com/prisma/claude-plugin",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.prisma.io/privacy"
 }
